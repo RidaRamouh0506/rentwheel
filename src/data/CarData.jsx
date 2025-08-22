@@ -92,3 +92,4 @@ export const carData = [
     fuel: "Hybrid",
   },
 ];
+

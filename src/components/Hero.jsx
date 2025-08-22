@@ -4,10 +4,11 @@ import Jeep from "../assets/jeep.png";
 import ToyotaRav4 from '../assets/Toyota-Rav4.png';
 import Button from "../General/Button";
 import useScroll from "../hooks/use-scroll";
-
+import { Link } from "react-router-dom";
 // Icons
 import { CircleCheck, ChevronRight, ArrowUp } from "lucide-react";
 import { useState } from "react";
+
 
 const Hero = () => {
   const scrolled = useScroll(100);
@@ -50,9 +51,11 @@ const Hero = () => {
             >
               Book Now <CircleCheck className="size-5" />
             </Button>
-            <Button className="border-2 border-transparent bg-color-100 text-white hover:border-color-100 hover:bg-transparent hover:text-color-100">
-              Learn More <ChevronRight className="size-5" />
-            </Button>
+           <Button className="border-2 border-transparent bg-color-100 text-white hover:border-color-100 hover:bg-transparent hover:text-color-100">
+  <Link to="/learn-more" className="flex items-center gap-2">
+    Learn More <ChevronRight className="size-5" />
+  </Link>
+</Button>
           </div>
         </div>
       </div>

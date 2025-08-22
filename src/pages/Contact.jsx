@@ -62,10 +62,10 @@ const Contact = () => {
             </p>
             <ul className="flex flex-col items-center gap-3 md:items-start">
               <li className="flex w-fit cursor-pointer items-center gap-2 text-lg font-medium text-color-200 transition-colors duration-300 hover:text-color-50 hover:[&_svg]:stroke-color-50">
-                <Phone className="size-6" /> <span>+123456789</span>
+                <Phone className="size-6" /> <span>+212673426198</span>
               </li>
               <li className="flex w-fit cursor-pointer items-center gap-2 text-lg font-medium text-color-200 transition-colors duration-300 hover:text-color-50 hover:[&_svg]:stroke-color-50">
-                <Mail className="size-6" /> <span>support@rentwheeel.com</span>
+                <Mail className="size-6" /> <span>RAMOUH@rentwheeel.com</span>
               </li>
               <li className="flex w-fit items-center gap-2 text-lg font-medium text-color-200 transition-colors duration-300 hover:text-color-50 hover:[&_svg]:stroke-color-50">
                 <MapPin className="size-6" /> <span>New York, USA</span>
